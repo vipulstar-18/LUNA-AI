@@ -1,0 +1,10 @@
+services:
+  luna:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - LUNA_ASSISTANT_NAME=LUNA
+      - LUNA_WAKE_WORD=LUNA

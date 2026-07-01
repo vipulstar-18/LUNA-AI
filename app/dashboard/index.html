@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LUNA</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <h1>LUNA</h1>
+          <p>Local-first personal agent</p>
+        </div>
+        <span id="wake">Wake word: LUNA</span>
+      </section>
+      <section class="workspace">
+        <div class="panel command-panel">
+          <label for="command">Ask LUNA</label>
+          <textarea id="command" rows="5" placeholder="Plan my day, remember a preference, draft a message..."></textarea>
+          <button id="send">Run locally</button>
+          <pre id="response"></pre>
+        </div>
+        <div class="panel">
+          <h2>Safety</h2>
+          <ul>
+            <li>No hidden camera or microphone.</li>
+            <li>Messages, payments, deletion, and device actions require confirmation.</li>
+            <li>Tool execution is audit logged.</li>
+            <li>Memories can be inspected and deleted.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="grid">
+        <div class="panel">
+          <h2>Memories</h2>
+          <div id="memories"></div>
+        </div>
+        <div class="panel">
+          <h2>Pending Confirmations</h2>
+          <div id="confirmations"></div>
+        </div>
+        <div class="panel">
+          <h2>Audit</h2>
+          <div id="audit"></div>
+        </div>
+        <div class="panel">
+          <h2>Modules</h2>
+          <div id="modules"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
